@@ -1,0 +1,5 @@
+numpy
+matplotlib
+pandas
+pygame
+pygame_gui
